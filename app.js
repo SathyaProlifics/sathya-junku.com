@@ -25,7 +25,7 @@
     card.append(el("h3", p.title), el("p", p.description), chips(p.tags));
     if (p.link) card.appendChild(link("View →", p.link, "more"));
     $("project-list").appendChild(card);
-    $("project-menu").appendChild(link(p.title, "#project-" + i));
+    $("project-menu").appendChild(link(p.title, p.link || "#project-" + i));
   });
   site.skills.forEach(function (s) {
     var card = el("article", "", "card");

@@ -5,7 +5,7 @@ window.SITE = {
       title: "AI Digital Twin",
       description: "A chat assistant that answers questions about my career, records follow-up requests and flags questions it can't answer.",
       tags: ["Python", "OpenAI", "Gradio", "Tool calling"],
-      link: "" // paste a demo or GitHub URL to show a "View" link
+      link: "MyAIAvatar/" // page or URL to open from the menu and the "View" link
     },
     {
       title: "Agentic AI Lab",
