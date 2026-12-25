@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sathya Junku | IT Consultant &amp; AI Engineer</title>
+  <meta name="description" content="Sathya Junku: IT consultant and AI engineer working on AI agents, multi-cloud architecture and enterprise systems.">
+  <link rel="canonical" href="https://sathya-junku.com/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="logo" href="#home" aria-label="Home">SJ</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false">&#9776;</button>
+      <nav id="menu">
+        <a href="#home">Home</a>
+        <div class="dropdown">
+          <a href="#projects">AI Agents &#9662;</a>
+          <div class="dropdown-menu" id="project-menu"></div>
+        </div>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="wrap">
+        <p class="prompt">&gt; sathya-junku.com</p>
+        <h1><span id="typed">Sathya Junku</span><span class="caret" aria-hidden="true"></span></h1>
+        <p class="role">IT Consultant &amp; AI Engineer</p>
+        <p class="lead">I build autonomous AI agents and intelligent systems that solve real enterprise problems.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">View AI Projects</a>
+          <a class="btn" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <p class="prompt">&gt; ai-agents</p>
+        <h2>Projects</h2>
+        <div class="grid" id="project-list"></div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <p class="prompt">&gt; skills</p>
+        <h2>Skills</h2>
+        <div class="grid" id="skill-list"></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <p class="prompt">&gt; about</p>
+        <h2>About</h2>
+        <div id="about-text" class="prose"></div>
+        <ul id="timeline" class="timeline"></ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <p class="prompt">&gt; contact</p>
+        <h2>Get in Touch</h2>
+        <p class="prose">Have a project in mind, or want to talk about AI and cloud? I'd like to hear from you.</p>
+        <div class="actions" id="contact-links"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">&copy; <span id="year"></span> Sathya Junku</div></footer>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
