@@ -43,7 +43,6 @@ window.SITE = {
   // Leave a value empty to hide that button.
   contact: [
     { label: "LinkedIn", url: "https://www.linkedin.com/in/sathyabhpl" },
-    { label: "GitHub", url: "https://github.com/SathyaProlifics" },
     { label: "Email", url: "" } // e.g. "mailto:hello@sathya-junku.com"
   ]
 };
